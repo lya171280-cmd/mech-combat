@@ -1,0 +1,5 @@
+Font: Cairo (Google Fonts, OFL-1.1) — downloaded 2026-12-27
+Regular 400: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf
+Bold 700:    https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf
+Obtained via fonts.googleapis.com/css2?family=Cairo:wght@400;700 (TTF)
+License: SIL Open Font License 1.1 — https://openfontlicense.org

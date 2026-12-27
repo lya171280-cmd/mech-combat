@@ -1,0 +1,2 @@
+Cairo font — SIL Open Font License 1.1 (see FONT_SOURCE.txt for source URLs).
+Full license: https://openfontlicense.org/open-font-license-official-text/
